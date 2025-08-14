@@ -7,7 +7,8 @@ html, body {
     display: flex;      /* Enable flexbox layout */
     flex-direction: column; /* Stack items vertically */
     min-height: 100vh;  /* Ensure full height */
-    background-color: #F7F9F9;
+    background-color: 
+#F7F9F9;
   }
   
   main {
@@ -17,7 +18,7 @@ html, body {
 
     font-family: Jacques Francois;
     color:#424949;
-    background-color: #909497;
+    background-color: #c0d0e0;
     
   }
   
@@ -79,8 +80,8 @@ html, body {
     
   }
   #image img{
-    width:300px;
-    height:300px;
+    width:100%;
+    height:auto;
     border-radius:50%;
   }
   
@@ -98,6 +99,29 @@ html, body {
 
   #description p{
     font-size: 30px;
+  }
+
+  #card-container
+  {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left:50px;
+    margin-top: 1;
+    height:auto;
+
+  }
+
+  .card {
+    width: 500px;
+    overflow: hidden;
+    margin:10px;
+  }
+  .card img {
+    width: 100%;          /* Fill the card’s width */
+    height: auto;         /* Keep proportions — no stretch */
+    display: block;
+    object-fit: cover;    /* Crop if necessary without distortion */
+
   }
   
 
